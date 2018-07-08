@@ -11,6 +11,7 @@ atom.packages.onDidActivateInitialPackages(() => {
 ```
 
 ## Commands
+Please feel free to add commands you use
 
 **Unstage The Last Commit**
 ``` javascript
